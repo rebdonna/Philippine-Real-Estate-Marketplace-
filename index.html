@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Philippine Real Estate Marketplace</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(135deg, #006400, #228B22);
+            color: white;
+            padding: 24px;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 28px;
+        }
+        header p {
+            margin-top: 8px;
+            opacity: 0.9;
+        }
+        nav {
+            background-color: #1a5c1a;
+            padding: 16px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 18px;
+            font-weight: 500;
+        }
+        nav a:hover {
+            color: #ffd700;
+        }
+        .search-bar {
+            background-color: white;
+            padding: 24px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .search-bar input, .search-bar select {
+            padding: 12px;
+            margin: 6px;
+            width: 220px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .search-bar button {
+            padding: 12px 24px;
+            background-color: #006400;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 32px auto;
+            padding: 0 16px;
+        }
+        .section-title {
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: #006400;
+        }
+        .property-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 24px;
+        }
+        .property-card {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: 0.3s;
+        }
+        .property-card:hover {
+            transform: translateY(-6px);
+        }
+        .property-image {
+            height: 200px;
+            background-color: #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #777;
+        }
+        .property-info {
+            padding: 20px;
+        }
+        .price {
+            font-size: 22px;
+            font-weight: bold;
+            color: #006400;
+            margin-bottom: 10px;
+        }
+        .location {
+            color: #666;
+            margin-bottom: 12px;
+        }
+        .details {
+            display: flex;
+            justify-content: space-between;
+            border-top: 1px solid #eee;
+            border-bottom: 1px solid #eee;
+            padding: 10px 0;
+            margin: 12px 0;
+        }
+        .view-btn {
+            width: 100%;
+            padding: 12px;
+            background-color: #006400;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🏡 Philippine Real Estate Marketplace</h1>
+        <p>Find your dream home, lot, or condo across the Philippines!</p>
+    </header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#properties">Properties</a>
+        <a href="#sell">Sell / Rent</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <div class="search-bar">
+        <input type="text" placeholder="City / Province (e.g., Cebu, Manila, Davao)">
+        <select>
+            <option>All Property Types</option>
+            <option>House & Lot</option>
+            <option>Condominium</option>
+            <option>Lot / Land</option>
+            <option>Apartment</option>
+        </select>
+        <select>
+            <option>All Prices</option>
+            <option>Under ₱1 Million</option>
+            <option>₱1M – ₱5M</option>
+            <option>₱5M – ₱10M</option>
+            <option>Above ₱10M</option>
+        </select>
+        <button>🔍 Search Properties</button>
+    </div>
+    <div class="container">
+        <h2 class="section-title">✨ Featured Properties</h2>
+        <div class="property-grid">
+            <div class="property-card">
+                <div class="property-image">🏠 Property Photo</div>
+                <div class="property-info">
+                    <div class="price">₱4,500,000</div>
+                    <div class="location">Quezon City, Metro Manila</div>
+                    <div class="details">
+                        <span>3 Beds</span>
+                        <span>2 Baths</span>
+                        <span>150 m²</span>
+                    </div>
+                    <button class="view-btn">View Details</button>
+                </div>
+            </div>
+            <div class="property-card">
+                <div class="property-image">🏢 Property Photo</div>
+                <div class="property-info">
+                    <div class="price">₱2,800,000</div>
+                    <div class="location">Cebu City, Cebu</div>
+                    <div class="details">
+                        <span>2 Beds</span>
+                        <span>1 Bath</span>
+                        <span>80 m²</span>
+                    </div>
+                    <button class="view-btn">View Details</button>
+                </div>
+            </div>
+            <div class="property-card">
+                <div class="property-image">🌴 Property Photo</div>
+                <div class="property-info">
+                    <div class="price">₱7,200,000</div>
+                    <div class="location">Davao City, Davao</div>
+                    <div class="details">
+                        <span>4 Beds</span>
+                        <span>3 Baths</span>
+                        <span>220 m²</span>
+                    </div>
+                    <button class="view-btn">View Details</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <p>&copy; 2026 Philippine Real Estate Marketplace. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
